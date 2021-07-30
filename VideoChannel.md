@@ -25,6 +25,5 @@ var frameOffset = messageBuffer.getUint32(12, true)
 var serverDataKey = messageBuffer.getUint32(16, true)
 
 var offset = 20
-
 var frameData = new Uint8Array(eventData.data, offset)
 ```
