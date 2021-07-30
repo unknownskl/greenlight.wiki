@@ -25,6 +25,18 @@ All messages are JSON strings converted to a ByteBuffer. In Javascript this can 
         "cv":""
     }
 
+## Game title change
+
+The Xbox will send a message once a game changes.
+
+    {
+        content: "{\"titleaumid\":\"PlayfulCorp.49013BFBD8849_7n7np5b8s1z70!NewSuperLuckysTale\",\"titleid\":\"71485103\"}"
+        cv: ""
+        id: "{166abad3-0542-4bf7-ae65-bb23e1d2f026}"
+        target: "/streaming/properties/titleinfo"
+        type: "Message"
+    }
+
 ## Custom UI Setup
 
 The message channel allows the stream to have custom UI control for Xbox dialogs.
