@@ -9,3 +9,9 @@
 [Audio Channel](AudioChannel)
 
 [Input Channel](InputChannel)
+
+[Control Channel](ControlChannel)
+
+[Message Channel](MessageChannel)
+
+[Chat Channel](ChatChannel)
