@@ -1,5 +1,9 @@
 [Home](Home)
 
+[Xbox Streaming API](XboxStreamingAPI)
+
+[WebRTC](WebRTC)
+
 ## Data channels
 
 [Video Channel](VideoChannel)
