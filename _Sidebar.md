@@ -1,7 +1,5 @@
 [Home](Home)
 
-[Protocol](Protocol)
-
 ## Data channels
 
 [Video Channel](VideoChannel)
