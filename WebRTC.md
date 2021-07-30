@@ -39,3 +39,7 @@ After setting the ICE candidates in your WebRTC configuration the client should 
     protocol: "chatV1"
 }
 ```
+
+Once the data channels are opened you have to process the incoming packets. Without sending any data back the stream will only last for +- 40 seconds. After this the stream will automatically close.
+
+To maintain the stream, you have to send data back to the Xbox via the `input` channel. You have to confirm the packets back that you have processed.
