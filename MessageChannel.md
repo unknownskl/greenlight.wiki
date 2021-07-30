@@ -16,7 +16,16 @@ All messages are JSON strings converted to a ByteBuffer. In Javascript this can 
         "cv":""
     }
 
-## Setup Custom UI
+## Handshake Response:
+
+    {
+        "type":"HandshakeAck",
+        "version":"messageV1",
+        "id":"0ab125e2-6eee-4687-a2f4-5cfb347f0643",
+        "cv":""
+    }
+
+## Setup Custom UI Request
 
     {
         "type": "Message",
