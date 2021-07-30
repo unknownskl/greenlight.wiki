@@ -7,7 +7,7 @@ All messages are JSON strings converted to a ByteBuffer. In Javascript this can 
     data = (new TextEncoder).encode(data)
 
 
-## Handshake Request:
+### Handshake Request:
 
     {
         "type":"Handshake",
@@ -16,7 +16,7 @@ All messages are JSON strings converted to a ByteBuffer. In Javascript this can 
         "cv":""
     }
 
-## Handshake Response:
+### Handshake Response:
 
     {
         "type":"HandshakeAck",
@@ -25,7 +25,11 @@ All messages are JSON strings converted to a ByteBuffer. In Javascript this can 
         "cv":""
     }
 
-## Setup Custom UI Request
+## Custom UI Setup
+
+The message channel allows the stream to have custom UI control for Xbox dialogs.
+
+### Setup Custom UI Request
 
     {
         "type": "Message",
