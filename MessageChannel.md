@@ -69,3 +69,11 @@ When a modal request comes op on the Xbox, you will receive a message via the me
 
 There will be no dialog on the video output when the custom UI is active. You need to respond on the channel using the packet below:
 
+    {
+        "type": "TransactionComplete",
+        "content":"{\"Result\":0}",
+        "id": "{66ea6856-c2f7-474e-a6d1-9578f2f28cd9}",
+        "cv": ""
+    }
+
+Content sends back a JSON encoded string back with the following format: `{ "Result": labelIndex }`
