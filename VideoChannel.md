@@ -3,7 +3,7 @@ The Video channel only receives data and does not send data to this channel.
 ## Packet format
 
 | Name | Type | Description |
-| ------------- | ------------- |:-----:|
+| ------------- | ------------- | ----- |
 | Frame ID | UInt32  (4bytes) | Video Frame ID |
 | Timestamp | UInt32  (4bytes) | Timestamp of the video frame |
 | Frame size | UInt32  (4bytes) | Length of the frame |
