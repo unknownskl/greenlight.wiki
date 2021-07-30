@@ -13,7 +13,7 @@ The Video channel only receives data and does not send data to this channel.
 
 ## Javascript example
 
-The example code below shows how the data is read in javascript. DataView() automatically sets the offset after reading the data. From byte 20 the video frame data can be read.
+The example code below shows how the data is read in javascript. DataView() automatically sets the offset after reading the data. From byte 20 the video frame data can be read. You can send the data right into a `Mediasource()` buffer to render. All frames must be rendered in order or else corruption will happen or the stream can stop working.
 
 ```
 var messageBuffer = new DataView(eventData.data);
