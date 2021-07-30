@@ -6,14 +6,14 @@ Technologies used:
 
 Documentation:
 
-- [Xbox Streaming API](Protocol/XboxStreamingAPI)
-- [WebRTC](Protocol/WebRTC)
+- [Xbox Streaming API](XboxStreamingAPI)
+- [WebRTC](WebRTC)
 
 WebRTC Datachannels:
 
-- [Video Channel](Protocol/Channels/VideoChannel)
-- [Audio Channel](Protocol/Channels/AudioChannel)
-- [Input Channel](Protocol/Channels/InputChannel)
-- [Control Channel](Protocol/Channels/ControlChannel)
-- [Message Channel](Protocol/Channels/MessageChannel)
-- [Chat Channel](Protocol/Channels/ChatChannel)
+- [Video Channel](VideoChannel)
+- [Audio Channel](AudioChannel)
+- [Input Channel](InputChannel)
+- [Control Channel](ControlChannel)
+- [Message Channel](MessageChannel)
+- [Chat Channel](ChatChannel)
