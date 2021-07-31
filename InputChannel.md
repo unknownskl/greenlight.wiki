@@ -67,12 +67,12 @@ For every frame you have to confirm you have to generate the data for. Recommend
 |------|------|-------------|
 | Gamepad index | Uint8 | Gamepad index: 0-3 |
 | Button mask | Uint16 | Bitwise binary. See table below for the values |
-| LeftThumbXAxis | Int16 | Left thumb X axis value: 32767, -32767 (Need fo confirm values) |
-| LeftThumbYAxis | Int16 | Left thumb Y axis value: 32767, -32767 (Need fo confirm values) |
-| RightThumbXAxis | Int16 | Right thumb X axis value: 32767, -32767 (Need fo confirm values) |
-| RightThumbYAxis | Int16 | Right thumb Y axis value: 32767, -32767 (Need fo confirm values) |
-| Left Trigger | UInt16 | Left trigger value: 0, 1 (Need fo confirm values) |
-| Right Trigger | UInt16 | Right trigger value: 0, 1 (Need fo confirm values) |
+| LeftThumbXAxis | Int16 | Left thumb X axis value: 32767, -32767 _(Need to confirm values)_ |
+| LeftThumbYAxis | Int16 | Left thumb Y axis value: 32767, -32767 _(Need to confirm values)_ |
+| RightThumbXAxis | Int16 | Right thumb X axis value: 32767, -32767 _(Need to confirm values)_ |
+| RightThumbYAxis | Int16 | Right thumb Y axis value: 32767, -32767 _(Need to confirm values)_ |
+| Left Trigger | UInt16 | Left trigger value: 0, 1 _(Need to confirm values)_ |
+| Right Trigger | UInt16 | Right trigger value: 0, 1 _(Need to confirm values)_ |
 | PhysicalPhysicality | UInt32 | Unknown, default value: 0 |
 | VirtualPhysicality | UInt32 | Unknown, default value: 0 |
 
