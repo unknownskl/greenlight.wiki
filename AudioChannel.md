@@ -2,6 +2,8 @@ The Audio channel only receives data and does not send data to this channel.
 
 ## Packet format
 
+`Total length: 12-?? bytes`
+
 | Name | Type | Description |
 | ------------- | ------------- | ----- |
 | Frame ID | UInt32  (4bytes) | Video Frame ID |
