@@ -61,14 +61,37 @@ First it writes the total number of gamepad headers to expect.
 
 For every frame you have to confirm you have to generate the data for. Recommended is not to put more then 30 frames in one packet.
 
-`Total length: 28 bytes`
+`Total length: 23 bytes`
 
 | Name | Type | Description |
 |------|------|-------------|
-| Server data key | Uint32 | Server data key value of the received video packet |
-| Video frame arrival time in ms | Uint32 | Arrival time of the video packet in ms |
-| Video frame render submit time in ms | Uint32 | Render submit time of the video packet in ms |
-| Video frame decoded submit time in ms | Uint32 | Video decoded time of the video packet in ms |
-| Video frame render time in ms | Uint32 | Render time of the video packet in ms |
-| Packet prepare time in ms | Uint32 | Packet prepare time in ms |
-| Packet send time in mms | Uint32 | Packet send time in ms |
+| Gamepad index | Uint8 | Gamepad index: 0-3 |
+| Button mask | Uint16 | Bitwise binary. See table below for the values |
+| LeftThumbXAxis | Int16 | Left thumb X axis value: 1, -1 |
+| LeftThumbYAxis | Int16 | Left thumb Y axis value: 1, -1 |
+| RightThumbXAxis | Int16 | Right thumb X axis value: 1, -1 |
+| RightThumbYAxis | Int16 | Right thumb Y axis value: 1, -1 |
+| Left Trigger | UInt16 | Left trigger value: 0, 1 |
+| Right Trigger | UInt16 | Right trigger value: 0, 1 |
+| PhysicalPhysicality | UInt32 | Unknown, default value: 0 |
+| VirtualPhysicality | UInt32 | Unknown, default value: 0 |
+
+Button Masks:
+
+| Button | Value |
+|--------|-------|
+| Nexus | 2 |
+| Menu | 4 |
+| View | 8 |
+| A | 16 |
+| B | 32 |
+| X | 64 |
+| Y | 128 |
+| Dpad up | 256 |
+| Dpad down | 512 |
+| Dpad left | 1024 |
+| Dpad right | 2048 |
+| Left Shoulder | 4096 |
+| Right Shoulder | 8192 |
+| Left Thumb | 16384 |
+| Right Thumb | 32768 |
