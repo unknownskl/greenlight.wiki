@@ -13,6 +13,16 @@ The input channel supports gamepad input, keyboard input and mouse input. Next t
 | Packet type | Uint8 | value is 8 for ClientMetadata (needed to get screensizes (Needed for metadata frame confirmation) |
 | Sequence num | Uint32 | Incrementing num |
 
+### Response metadata
+
+`Total length: 5 bytes`
+
+| Name | Type | Description |
+|------|------|-------------|
+| Packet type | Uint8 | value is 16 for ServerMetadata |
+| Display height | Uint32 | Video source screen height |
+| Display width | Uint32 | Video source screen width |
+
 ## Input send packet
 
 ### Packet Header
