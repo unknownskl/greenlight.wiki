@@ -4,12 +4,12 @@ The input channel supports gamepad input, keyboard input and mouse input. Next t
 
 ## Packet Header
 
+`Total length: 5 bytes`
+
 | Name | Type | Description |
 |------|------|-------------|
 | Packet type | Uint8 | value is 8 for ClientMetadata (needed to get screensizes (Needed for frame confirmation) |
 | Sequence num | Uint32 | Incrementing num |
-
-`Total length: 5 bytes`
 
 ## Metadata Headers
 
