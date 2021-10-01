@@ -1,3 +1,7 @@
+- [Plugins](Plugins)
+
+## Technical documentation
+
 Technologies used:
 
 - WebRTC
