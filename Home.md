@@ -1,3 +1,5 @@
+# This information is outdated. Please check [xbox-cloud-player](https://github.com/unknownskl/xbox-xcloud-player) for up to date code and examples
+
 - [Plugins](Plugins)
 
 ## Technical documentation
